@@ -1,4 +1,4 @@
-# Syncsphere Api Tests
+# Syncsphere API Tests
 
 REST Assured test suite and migration proposal that replaces a Postman collection with automated tests.
 
