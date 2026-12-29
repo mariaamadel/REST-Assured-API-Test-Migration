@@ -1,5 +1,5 @@
-# syncsphere-api-tests
+# SyncSphere API Tests
 
-SyncSphere API tests.
+REST Assured test suite and migration proposal that replaces a Postman collection with automated tests.
 
 sprints.ai item 16691.
